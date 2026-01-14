@@ -1,7 +1,7 @@
 # Introduction
 
 This repository contains the code and the pitch deck of a **messaging application developed in Java**.  
-Using the same codebase, the application can run **locally** or be **connected to a server user**, allowing users to exchange messages and access many additional features.
+Using the same codebase, the application can run **locally** or be **connected to a server user**, allowing users to exchange messages and access many additional features. 
 
 As this was one of my very first programming projects, please be indulgent with the code quality and file organization. It is always interesting to look back and see how much improvement has been made since then.
 
@@ -19,6 +19,7 @@ As this was one of my very first programming projects, please be indulgent with 
 - Display of connected users with interactive user buttons
 - Account deletion
 - Statistics display
+- Message history stored and fetched from a SQL database
 
 ## Projet_ING3
 
